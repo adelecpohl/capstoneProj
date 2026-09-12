@@ -50,6 +50,7 @@ def process_single_tape(tape_path):
     tape_cuts = detect_tape_cuts(tape_path, cap)
 
     # save the segment data to a JSON
+    save_segments_to_json(tape_parent_path, tape_cuts, frames_per_second, total_frames)
     
 
 
@@ -75,8 +76,12 @@ def save_segments_to_json(tape_path, cuts, frames_per_second, total_frames, outp
         "segments": segments,
     }
 
-    # TODO: output_path for segmented sub-videos 
-    output_path = 
+    # TODO: output_parent_path for segmented sub-videos 
+    output_parent_path = Path.cwd() / "segments" / "json"
+    output_parent_path.mkdir(parents=True, exist_ok=True)
+
+    #TODO: add the segment JSON file name
+
 
 
 def detect_tape_cuts(tape_path, cap, sample_every_n_frames=5, threshold=0.6):
