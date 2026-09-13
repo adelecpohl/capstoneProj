@@ -1,6 +1,7 @@
 import cv2
 import numpy as np
 import logging
+from pathlib import Path
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
@@ -81,6 +82,12 @@ def save_segments_to_json(tape_path, cuts, frames_per_second, total_frames, outp
     output_parent_path.mkdir(parents=True, exist_ok=True)
 
     #TODO: add the segment JSON file name
+    tape_name = Path(tape_path).stem
+    segment_json_path = (output_parent_path / tape_name).with_suffix(".json")
+
+    with open(segment_json_path, "w") as f:
+        json.dump(data, f, indent=2)
+
 
 
 
