@@ -46,13 +46,45 @@ def process_single_tape(tape_path):
     tape_height = cap.get(cv2.CAP_PROP_FRAME_HEIGHT)
     logging.info(f"[{tape_path}] Tape size (pixels) = {int(tape_width)}x{int(tape_height)}")
 
+    find_scenes_and_split(tape_path, frames_per_second, segment_dir)
+
     # list of (frame_index, timestamp_second) to represent sub-video segment start times in each tape
     tape_cuts = []
     tape_cuts = detect_tape_cuts(tape_path, cap)
 
     # save the segment data to a JSON
-    save_segments_to_json(tape_parent_path, tape_cuts, frames_per_second, total_frames)
+    save_segments_to_json(tape_path, tape_cuts, frames_per_second, total_frames, segment_dir)
     
+
+
+def find_scenes_and_split(tape_path: str, frames_per_second: float, output_dir: str = "output_scenes"):
+    # 1. Open the video file
+    video = open_video(tape_path)
+    
+    # 2. Initialize the SceneManager and add a detector
+    # ContentDetector balances fast cuts and camera movement changes
+    scene_manager = SceneManager()
+    scene_manager.add_detector(AdaptiveDetector(adaptive_threshold=4.0, min_scene_len=(frames_per_second * MIN_SEGMENT_DURATION)))
+    
+    # 3. Perform scene detection on the video
+    print(f"[{tape_path}] Analyzing video...")
+    scene_manager.detect_scenes(video)
+    
+    # 4. Get the list of detected scenes (tuples of FrameTimecodes)
+    scene_list = scene_manager.get_scene_list()
+    logging.info(f"[{tape_path}] Detected {len(scene_list)} scenes.")
+    
+    # 5. logging.info out the timecodes for each scene
+    for i, scene in enumerate(scene_list):
+        start_time, end_time = scene
+        logging.info(f"Scene {i+1}: Start {start_time.get_timecode()} | End {end_time.get_timecode()}")
+        
+    # 6. Optional: Split the video into individual clips
+    if scene_list:
+        os.makedirs(output_dir, exist_ok=True)
+        logging.info(f"Splitting {tape_path} and saving clips to '{output_dir}'...")
+        split_video_ffmpeg(tape_path, scene_list, output_dir=output_dir)
+        logging.info(f"[{tape_path}] Splitting complete!")
 
 
 def save_segments_to_json(tape_path, cuts, frames_per_second, total_frames, output_path):
