@@ -7,3 +7,5 @@ SEGMENT_DIR = PROJECT_ROOT / "segments"
 SEGMENT_DIR.mkdir(parents=True, exist_ok=True)
 JSON_DIR = PROJECT_ROOT / "json"
 JSON_DIR.mkdir(parents=True, exist_ok=True)
+DEBUG_DIR = PROJECT_ROOT / "debug"
+DEBUG_DIR.mkdir(parents=True, exist_ok=True)
