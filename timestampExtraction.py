@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 from datetime import datetime
 import config
+import videoModels
 
 # TODO: Copied from segmentation.py - need to find a way to resue the original variables and their values
 
@@ -32,34 +33,74 @@ TESSERACT_CONFIG = f"{PSM_FLAG} {PSM} {WHITE_LIST_FLAG}={WHITE_LIST}"
 MAX_SAMPLES = 1800
 TARGET_HEIGHT = 120
 DEFAULT_TIMESTAMP_BOX = (405, 392, 239, 41)
+SECONDARY_TIMESTAMP_BOX = (408, 352, 239, 46)
 
 # Day and year are always digits, so map letters to lookalike digits
 # Month contains letters, so map digits to lookalike letters
 TO_DIGIT_MAPPING = str.maketrans({"O": "0", "D": "0", "L": "1", "S": "5", "G": "6", "B": "8"})
 TO_LETTER_MAPPING = str.maketrans({"0": "O", "5": "S", "6": "G", "8": "B"})
 
-def extract_segment_timestamp(video_path, timestamp_box=DEFAULT_TIMESTAMP_BOX):
+YEAR_RANGE = (1995, 2012)
 
-    crops = sample_crops(video_path, timestamp_box=timestamp_box)
+def extract_tape_timestamps(tape_path, segment_dir, json_dir, timestamp_box=DEFAULT_TIMESTAMP_BOX):
+
+    crops, total_frames, frames_per_second = sample_tape(tape_path, timestamp_box=timestamp_box)
     if not crops:
-        logging.warning(f"No frames could be read from {video_path}")
+        logging.warning(f"No frames could be read from {tape_path}")
         return None, 0.0, None
  
-    # Step 1: OCR each sampled frame and majority-vote
-    stem = Path(video_path).stem
-    reads = [ocr_crop(crop, f"{stem}_frame{idx:07d}") for idx, crop in crops]
-    valid = [date for date in reads if date is not None]
+    stem = Path(tape_path).stem
 
-    if not valid:
+    tape = videoModels.Tape(
+    tape_path=Path(tape_path), 
+    tape_id=stem,
+    frames_per_second=frames_per_second
+    )
+    reads = []
+    min_gap = tape.frames_per_second * MIN_SEGMENT_DURATION
+    last_read = {}
+
+    for frame_idx, crop in crops:
+        date = ocr_crop(crop)
+        if date is None:
+            continue
+
+        # Prevent the same timestamp date from being added multiple time if the frame is within 5 seconds of the last read
+        prev_read_frame = last_read.get(date)
+        if prev_read_frame is None or frame_idx - prev_read_frame > min_gap:
+            print(f"CHICHI added the same timestamp")
+            reads.append(videoModels.Timestamp(frame=frame_idx, date=date))
+
+        last_read[date] = frame_idx
+
+    if not reads:
         ## valid is empty
         logging.warning(f"No timestamp found in {stem}")
-    if len(set(valid)) > 1:
-        logging.warning(f"Multiple timestamps found in {stem}")
-        for d in set(valid):
-            logging.warning(f"[{stem}] has timestamp {d}")
-    return valid
+        return None
+    else:
+        json_path = generate_segment(tape, reads, total_frames, json_dir, segment_dir)
+        return json_path
 
-def ocr_crop(crop, debug_name="pohlac"):
+def generate_segment(tape, reads, total_frames, json_dir, segment_dir):
+    fps = tape.frames_per_second
+    tape_end_sec = total_frames / fps
+    for i, r in enumerate(reads, start=1):
+        logging.debug(f"[{tape.tape_id}] has timestamp {r.date}")
+        start_sec = r.frame / fps
+        if i + 1 < len(reads):
+            end_sec = reads[i + 1].frame / fps
+        else:
+            end_sec = tape_end_sec
+
+        segment_path = f"{segment_dir}/{str(tape.tape_id)}-Segment-{i:03d}.mp4"
+        tape.add_segment_with_timestamp(segment_path=segment_path, segment_index=i, start_sec=round(start_sec, 2), end_sec=round(end_sec, 2), timestamp=r)
+
+    tape.convert_to_dict()
+    json_path = (json_dir / tape.tape_id).with_suffix(".json")
+    tape.save_to_json(json_path)
+    return json_path
+
+def ocr_crop(crop, debug_name=None):
     """Try each threshold until one gives a valid date. Returns the date or None."""
     for thresh in THRESHOLDS:
         black_and_white = preprocess(crop, thresh)
@@ -67,7 +108,7 @@ def ocr_crop(crop, debug_name="pohlac"):
         
  
         if raw_timestamp != '':
-            logging.info(f"Raw timestamp {raw_timestamp!r} (threshold {thresh})")
+            # logging.info(f"Raw timestamp {raw_timestamp!r} (threshold {thresh})")
             filtered_timestamp = parse(raw_timestamp)
             if filtered_timestamp is not None:
                 logging.info(f"Found timestamp {filtered_timestamp}!")
@@ -95,12 +136,13 @@ def preprocess(crop, thresh):
     # Dark text on a light background with a white margin, as Tesseract prefers
     black_and_white = cv2.bitwise_not(mask)
     return cv2.copyMakeBorder(black_and_white, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=255)
- 
 
-def sample_crops(video_path, timestamp_box=DEFAULT_TIMESTAMP_BOX):
+
+def sample_tape(tape_path, timestamp_box=DEFAULT_TIMESTAMP_BOX):
     """Read the segment and return up to MAX_SAMPLES timestamp crops, spread evenly."""
-    cap = cv2.VideoCapture(str(video_path))
+    cap = cv2.VideoCapture(str(tape_path))
     total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+    frames_per_second = cap.get(cv2.CAP_PROP_FPS)   
     step = max(total_frames // MAX_SAMPLES, 1)
  
     crops = []
@@ -112,16 +154,17 @@ def sample_crops(video_path, timestamp_box=DEFAULT_TIMESTAMP_BOX):
         if frame_index % step == 0 and len(crops) < MAX_SAMPLES:
             x, y, w, h = timestamp_box
             frame = frame[y:y + h, x:x + w]
+            
             crops.append((frame_index, frame))
         frame_index += 1
  
     cap.release()
-    return crops
+    return crops, total_frames, frames_per_second
 
 def parse(raw_timestamp):
 
     # Remove all whitespaces
-    # Date in video is formatted 'MAY 10 2000' but becomes 'MAY10200' for regex compatibility
+    # Date in video is formatted 'MAY 10 2000' but becomes 'MAY102000' for regex compatibility
     # Split by position: 3-letter month, 1-2 digit day, 4-digit year
 
     compact = re.sub(r"\s+", "", raw_timestamp.upper())
@@ -139,18 +182,21 @@ def parse(raw_timestamp):
     try:
         verified_timestamp = datetime.strptime(filtered_timestamp, "%b %d %Y").date()
     except ValueError:
-        logging.info("Timestamp found is not an actual date")
+        logging.info(f"Timestamp {filtered_timestamp} is not an actual date")
         return None
 
+    if not (YEAR_RANGE[0] <= verified_timestamp.year <= YEAR_RANGE[1]):
+        return None
+    
     return verified_timestamp
 
-def extract_timestamps(segment_dir):
-    for item in segment_dir.iterdir():
+def extract_timestamps(tape_dir, segment_dir, json_dir):
+    for item in tape_dir.iterdir():
         if item.is_file() and item.suffix.lower() == ".mp4":
             logging.info(f"Found segmented video: {item.resolve()}")
-            timestamps_found = extract_segment_timestamp(item.resolve())
+            timestamps_found = extract_tape_timestamps(item.resolve(), segment_dir, json_dir)
     logging.info(f"Finished extracting timestamps in segmented sub-videos")
 
 
 if __name__ == "__main__":
-    extract_timestamps(config.SEGMENT_DIR)
+    extract_timestamps(config.TAPE_DIR)
