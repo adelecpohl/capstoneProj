@@ -1,0 +1,14 @@
+{
+    "birthday":      ["birthday party", "birthday", "bday", "b-day"],
+    "christmas":     ["christmas eve", "christmas morning", "christmas", "xmas"],
+    "thanksgiving":  ["thanksgiving"],
+    "easter":        ["easter egg hunt", "easter", "egg hunt"],
+    "halloween":     ["trick or treating", "trick-or-treating", "halloween"],
+    "holiday_other": ["fourth of july", "4th of july", "july 4th", "independence day",
+                      "new year's eve", "new years eve", "new year's", "new years"],
+    "wedding":       ["wedding"],
+    "performance":   ["dance recital", "school play", "recital", "concert", "pageant"],
+    "ceremony":      ["first communion", "graduation", "baptism", "communion"],
+    "vacation":      ["vacation", "road trip"],
+    "birth":         ["was born", "birth", "born", "hospital"]
+}

@@ -1,0 +1,9 @@
+{
+    "christmas":     ["Christmas Day"],
+    "thanksgiving":  ["Thanksgiving Day"],
+    "easter":        ["Easter Sunday"],
+    "family_bday":   ["Adele Pohl's Birthday", "Andrew Pohl's Birthday",
+                      "Sara Pohl's Birthday", "Craig Pohl's Birthday"],
+    "halloween":     ["Halloween"],
+    "holiday_other": ["Independence Day"]
+}

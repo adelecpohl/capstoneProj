@@ -1,0 +1,82 @@
+{
+  "christmas": [
+    "a family opening presents around a decorated Christmas tree",
+    "a living room with a Christmas tree, lights, and wrapped gifts",
+    "children in pajamas unwrapping gifts on Christmas morning",
+    "a family Christmas dinner with holiday decorations"
+  ],
+  "thanksgiving": [
+    "a family gathered around a dinner table with a roast turkey",
+    "a large holiday dinner with relatives sitting at a long table",
+    "someone carving a turkey at a family dinner",
+    "a kitchen full of relatives cooking a big holiday meal"
+  ],
+  "easter": [
+    "children hunting for Easter eggs in a yard",
+    "kids holding Easter baskets filled with colored eggs",
+    "a family dyeing Easter eggs at a kitchen table",
+    "children in spring dresses and suits on Easter morning"
+  ],
+  "birthday": [
+    "a child blowing out candles on a birthday cake",
+    "people singing around a birthday cake with lit candles",
+    "a birthday party with balloons, party hats, and presents",
+    "a child opening birthday presents surrounded by friends"
+  ],
+  "halloween": [
+    "children in Halloween costumes trick-or-treating",
+    "kids in costumes holding candy bags at a front door at night",
+    "carving jack-o'-lanterns from pumpkins",
+    "a child showing off a Halloween costume"
+  ],
+"holiday_other": [
+  "fireworks exploding in the night sky",
+  "a backyard cookout decorated with American flags",
+  "people celebrating New Year's Eve with party hats and noisemakers",
+  "a family holiday gathering with festive decorations"
+],
+  "wedding": [
+    "a bride in a white wedding dress walking down the aisle",
+    "a wedding ceremony with guests seated in rows",
+    "a couple cutting a wedding cake at a reception",
+    "guests dancing at a wedding reception"
+  ],
+  "performance": [
+    "children performing on a stage in front of an audience",
+    "a child dancing at a recital",
+    "a school play with kids in costumes on stage",
+    "a choir of children singing on risers"
+  ],
+  "ceremony": [
+    "graduates in caps and gowns at a graduation ceremony",
+    "a baby being baptized in a church",
+    "a child in a white dress at a first communion",
+    "a child receiving an award or certificate on stage"
+  ],
+  "vacation": [
+    "a family playing on a sandy beach by the ocean",
+    "a family on a trip at a scenic overlook in the mountains",
+    "children swimming in a hotel pool",
+    "a family at a theme park"
+  ],
+  "everyday": [
+    "children playing in a living room at home",
+    "kids playing in a backyard on an ordinary day",
+    "a family eating an ordinary meal at the kitchen table",
+    "a baby crawling on the floor at home"
+  ],
+  "birth": [
+    "a newborn baby wrapped in a blanket in a hospital bassinet",
+    "a mother in a hospital bed holding her newborn baby",
+    "a father holding a newborn baby in a hospital room",
+    "a nurse weighing a newborn baby in a hospital nursery",
+    "family members visiting a new baby in a hospital room"
+  ],
+  "blank": [
+    "a solid blue screen with no picture",
+    "a plain bright blue video screen with text",
+    "static and snow on a television screen",
+    "a black screen with no image",
+    "distorted video with horizontal lines and tracking noise"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+    "kw_birthday":     ["happy birthday", "make a wish", "blow out", "candles"],
+    "kw_christmas":    ["merry christmas", "santa", "christmas"],
+    "kw_thanksgiving": ["thanksgiving", "turkey", "thankful"],
+    "kw_easter":       ["easter", "egg hunt", "easter bunny"],
+    "kw_halloween":    ["trick or treat", "costume", "halloween"],
+    "kw_holiday":      ["fourth of july", "fireworks", "happy new year"],
+    "kw_wedding":      ["bride", "groom", "wedding", "marriage"],
+    "kw_performance":  ["recital", "on stage", "applause", "the play"],
+    "kw_ceremony":     ["graduation", "graduate", "baptism", "communion"],
+    "kw_vacation":     ["vacation", "beach", "hotel", "we made it"]
+}

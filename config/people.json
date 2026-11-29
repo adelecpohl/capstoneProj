@@ -1,0 +1,22 @@
+{
+    "craig_pohl":          {"name": "Craig Pohl", "aliases": ["craig", "craig pohl"]},
+    "sara_pohl":           {"name": "Sara Pohl", "aliases": ["sara", "sara pohl"]},
+    "andrew_pohl":         {"name": "Andrew Pohl", "aliases": ["andrew", "andrew pohl", "bust", "buster brown", "buster"]},
+    "adele_pohl":          {"name": "Adele Pohl", "aliases": ["adele", "adele pohl", "shoogabee", "shooga"]},
+    "mark_mason":          {"name": "Mark Mason", "aliases": ["mark", "mark mason", "grandpa", "pawpaw"]},
+    "sheree_mason":        {"name": "Sheree Mason", "aliases": ["sheree", "sheree mason", "grandma"]},
+    "barbara_pohl":        {"name": "Barbara Pohl", "aliases": ["barbara", "barb", "barbara pohl", "barb pohl", "grandma pohl"]},
+    "charlie_pohl":        {"name": "Charlie Pohl", "aliases": ["charlie", "charlie pohl", "grandpa pohl"]},
+    "adele_draper":        {"name": "Adele Draper", "aliases": ["adele draper", "grandma adele"]},
+    "bill_mason":          {"name": "Bill Mason", "aliases": ["bill", "bill mason", "great grandpa"]},
+    "lenore_mason":        {"name": "Lenore Mason", "aliases": ["lenore", "lenore mason", "great grandma"]},
+    "matt_mason":          {"name": "Matt Mason", "aliases": ["matt", "matt mason", "uncle matt"]},
+    "keith_pohl":          {"name": "Keith Pohl", "aliases": ["keith", "keith pohl", "uncle keith"]},
+    "ken_pohl":            {"name": "Ken Pohl", "aliases": ["ken", "ken pohl", "uncle ken"]},
+    "karen_solverud":      {"name": "Karen Solverud", "aliases": ["karen", "karen solverud"]},
+    "anne_marie_fletcher": {"name": "Anne Marie Fletcher", "aliases": ["anne marie", "anne marie fletcher"]},
+    "jerry_pohl":          {"name": "Jerry Pohl", "aliases": ["jerry", "jerry pohl", "uncle jerry"]},
+    "tom_mason":           {"name": "Tom Mason", "aliases": ["tom", "tom mason", "uncle tom"]},
+    "kathy_mckeever":      {"name": "Kathy McKeever", "aliases": ["kathy", "kathy mckeever", "aunt kathy"]},
+    "mary_corchran":       {"name": "Mary Corchran", "aliases": ["mary", "mary corchran", "aunt mary"]}
+}
