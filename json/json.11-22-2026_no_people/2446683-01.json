@@ -1,0 +1,24 @@
+{
+  "tape_path": "/home/pohlac/proj/tapes/2446683-01.mp4",
+  "tape_id": "2446683-01",
+  "frames_per_second": 29.97,
+  "width": null,
+  "height": null,
+  "timestamp_crop": null,
+  "segments": [
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-01-Segment-001.mp4",
+      "tape_id": "2446683-01",
+      "segment_index": 1,
+      "start_sec": 13.81,
+      "end_sec": 7499.63,
+      "timestamp": {
+        "date": "2000-06-14",
+        "frame": 450
+      },
+      "people": null,
+      "segment_id": "2446683-01-Segment-001",
+      "duration_sec": 7485.82
+    }
+  ]
+}

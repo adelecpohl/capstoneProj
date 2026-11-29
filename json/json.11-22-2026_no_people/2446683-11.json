@@ -1,0 +1,276 @@
+{
+  "tape_path": "/home/pohlac/proj/tapes/2446683-11.mp4",
+  "tape_id": "2446683-11",
+  "frames_per_second": 29.97,
+  "width": null,
+  "height": null,
+  "timestamp_crop": null,
+  "segments": [
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-001.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 1,
+      "start_sec": 7.17,
+      "end_sec": 175.18,
+      "timestamp": {
+        "date": "2002-04-11",
+        "frame": 240
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-001",
+      "duration_sec": 168.01
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-002.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 2,
+      "start_sec": 175.18,
+      "end_sec": 806.64,
+      "timestamp": {
+        "date": "2002-04-12",
+        "frame": 5250
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-002",
+      "duration_sec": 631.46
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-003.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 3,
+      "start_sec": 806.64,
+      "end_sec": 1000.8,
+      "timestamp": {
+        "date": "2002-04-13",
+        "frame": 24180
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-003",
+      "duration_sec": 194.16
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-004.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 4,
+      "start_sec": 1000.8,
+      "end_sec": 1360.96,
+      "timestamp": {
+        "date": "2002-04-27",
+        "frame": 30030
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-004",
+      "duration_sec": 360.16
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-005.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 5,
+      "start_sec": 1360.96,
+      "end_sec": 2357.19,
+      "timestamp": {
+        "date": "2002-05-10",
+        "frame": 40830
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-005",
+      "duration_sec": 996.23
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-006.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 6,
+      "start_sec": 2357.19,
+      "end_sec": 2460.96,
+      "timestamp": {
+        "date": "2002-05-11",
+        "frame": 70650
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-006",
+      "duration_sec": 103.77
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-007.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 7,
+      "start_sec": 2460.96,
+      "end_sec": 2943.08,
+      "timestamp": {
+        "date": "2002-05-12",
+        "frame": 73770
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-007",
+      "duration_sec": 482.12
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-008.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 8,
+      "start_sec": 2943.08,
+      "end_sec": 3065.6,
+      "timestamp": {
+        "date": "2002-07-21",
+        "frame": 88230
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-008",
+      "duration_sec": 122.52
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-009.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 9,
+      "start_sec": 3065.6,
+      "end_sec": 3300.93,
+      "timestamp": {
+        "date": "2002-07-23",
+        "frame": 91890
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-009",
+      "duration_sec": 235.33
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-010.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 10,
+      "start_sec": 3300.93,
+      "end_sec": 3401.63,
+      "timestamp": {
+        "date": "2002-07-24",
+        "frame": 98940
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-010",
+      "duration_sec": 100.7
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-011.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 11,
+      "start_sec": 3401.63,
+      "end_sec": 3548.58,
+      "timestamp": {
+        "date": "2002-07-25",
+        "frame": 101970
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-011",
+      "duration_sec": 146.95
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-012.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 12,
+      "start_sec": 3548.58,
+      "end_sec": 4026.06,
+      "timestamp": {
+        "date": "2002-08-31",
+        "frame": 106380
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-012",
+      "duration_sec": 477.48
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-013.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 13,
+      "start_sec": 4026.06,
+      "end_sec": 4568.13,
+      "timestamp": {
+        "date": "2002-10-30",
+        "frame": 120690
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-013",
+      "duration_sec": 542.07
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-014.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 14,
+      "start_sec": 4568.13,
+      "end_sec": 5244.48,
+      "timestamp": {
+        "date": "2002-12-25",
+        "frame": 136920
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-014",
+      "duration_sec": 676.35
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-015.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 15,
+      "start_sec": 5244.48,
+      "end_sec": 6102.67,
+      "timestamp": {
+        "date": "2003-04-20",
+        "frame": 157230
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-015",
+      "duration_sec": 858.19
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-016.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 16,
+      "start_sec": 6102.67,
+      "end_sec": 6537.04,
+      "timestamp": {
+        "date": "2003-04-29",
+        "frame": 182910
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-016",
+      "duration_sec": 434.37
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-017.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 17,
+      "start_sec": 6537.04,
+      "end_sec": 6789.86,
+      "timestamp": {
+        "date": "2003-05-03",
+        "frame": 195930
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-017",
+      "duration_sec": 252.82
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-018.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 18,
+      "start_sec": 6789.86,
+      "end_sec": 7101.77,
+      "timestamp": {
+        "date": "2003-05-11",
+        "frame": 203520
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-018",
+      "duration_sec": 311.91
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-11-Segment-019.mp4",
+      "tape_id": "2446683-11",
+      "segment_index": 19,
+      "start_sec": 7101.77,
+      "end_sec": 7495.9,
+      "timestamp": {
+        "date": "2003-05-11",
+        "frame": 212850
+      },
+      "people": null,
+      "segment_id": "2446683-11-Segment-019",
+      "duration_sec": 394.13
+    }
+  ]
+}

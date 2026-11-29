@@ -1,0 +1,255 @@
+{
+  "tape_path": "/home/pohlac/proj/tapes/2446683-16.mp4",
+  "tape_id": "2446683-16",
+  "frames_per_second": 29.97,
+  "width": null,
+  "height": null,
+  "timestamp_crop": null,
+  "segments": [
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-001.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 1,
+      "start_sec": 5.47,
+      "end_sec": 69.47,
+      "timestamp": {
+        "date": "2003-09-21",
+        "frame": 180
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "andrew_pohl",
+            "age": 0.18,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 1
+      },
+      "segment_id": "2446683-16-Segment-001",
+      "duration_sec": 64.0
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-002.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 2,
+      "start_sec": 69.47,
+      "end_sec": 706.97,
+      "timestamp": {
+        "date": "2003-10-18",
+        "frame": 2100
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "andrew_pohl",
+            "age": 0.25,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 1
+      },
+      "segment_id": "2446683-16-Segment-002",
+      "duration_sec": 637.5
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-003.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 3,
+      "start_sec": 706.97,
+      "end_sec": 772.51,
+      "timestamp": {
+        "date": "2003-10-28",
+        "frame": 21240
+      },
+      "people": null,
+      "segment_id": "2446683-16-Segment-003",
+      "duration_sec": 65.54
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-004.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 4,
+      "start_sec": 772.51,
+      "end_sec": 934.67,
+      "timestamp": {
+        "date": "2003-10-30",
+        "frame": 23160
+      },
+      "people": null,
+      "segment_id": "2446683-16-Segment-004",
+      "duration_sec": 162.16
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-005.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 5,
+      "start_sec": 934.67,
+      "end_sec": 978.31,
+      "timestamp": {
+        "date": "2003-10-31",
+        "frame": 28020
+      },
+      "people": null,
+      "segment_id": "2446683-16-Segment-005",
+      "duration_sec": 43.64
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-006.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 6,
+      "start_sec": 978.31,
+      "end_sec": 4555.09,
+      "timestamp": {
+        "date": "2003-11-01",
+        "frame": 29340
+      },
+      "people": null,
+      "segment_id": "2446683-16-Segment-006",
+      "duration_sec": 3576.78
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-007.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 7,
+      "start_sec": 4555.09,
+      "end_sec": 4707.64,
+      "timestamp": {
+        "date": "2003-11-02",
+        "frame": 136530
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "andrew_pohl",
+            "age": 0.29,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 1
+      },
+      "segment_id": "2446683-16-Segment-007",
+      "duration_sec": 152.55
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-008.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 8,
+      "start_sec": 4707.64,
+      "end_sec": 5224.42,
+      "timestamp": {
+        "date": "2003-12-01",
+        "frame": 141090
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "andrew_pohl",
+            "age": 0.37,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 1
+      },
+      "segment_id": "2446683-16-Segment-008",
+      "duration_sec": 516.78
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-009.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 9,
+      "start_sec": 5224.42,
+      "end_sec": 5832.1,
+      "timestamp": {
+        "date": "2003-12-16",
+        "frame": 156600
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "adele_pohl",
+            "age": 3.6,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 1
+      },
+      "segment_id": "2446683-16-Segment-009",
+      "duration_sec": 607.68
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-010.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 10,
+      "start_sec": 5832.1,
+      "end_sec": 6475.41,
+      "timestamp": {
+        "date": "2003-12-25",
+        "frame": 174810
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "adele_pohl",
+            "age": 3.63,
+            "source": "birthday"
+          },
+          {
+            "name": "andrew_pohl",
+            "age": 0.44,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 2
+      },
+      "segment_id": "2446683-16-Segment-010",
+      "duration_sec": 643.31
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-011.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 11,
+      "start_sec": 6475.41,
+      "end_sec": 6636.94,
+      "timestamp": {
+        "date": "2003-12-25",
+        "frame": 194070
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "andrew_pohl",
+            "age": 0.44,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 1
+      },
+      "segment_id": "2446683-16-Segment-011",
+      "duration_sec": 161.53
+    },
+    {
+      "segment_path": "/home/pohlac/proj/segments/2446683-16-Segment-012.mp4",
+      "tape_id": "2446683-16",
+      "segment_index": 12,
+      "start_sec": 6636.94,
+      "end_sec": 7497.7,
+      "timestamp": {
+        "date": "2004-01-26",
+        "frame": 198930
+      },
+      "people": {
+        "persons": [
+          {
+            "name": "adele_pohl",
+            "age": 3.72,
+            "source": "birthday"
+          }
+        ],
+        "number_people": 1
+      },
+      "segment_id": "2446683-16-Segment-012",
+      "duration_sec": 860.76
+    }
+  ]
+}
